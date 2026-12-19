@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Instructions>
+    <Video id="topfurbyfails"/>
+    <English>
+        <Event time="1.0">
+            <Action>75 0 1 2</Action>
+        </Event>
+        <Event time="5.0">
+            <Action>75 0 1 3</Action>
+        </Event>
+        <Event time="10.0">
+            <Action>75 0 1 4</Action>
+        </Event>
+        <Event time="15.0">
+            <Action>75 0 1 5</Action>
+        </Event>
+    </English>
+    <Russian>
+        <Event time="1.0">
+            <Action>75 0 1 2</Action>
+        </Event>
+        <Event time="5.0">
+            <Action>75 0 1 3</Action>
+        </Event>
+        <Event time="10.0">
+            <Action>75 0 1 4</Action>
+        </Event>
+        <Event time="15.0">
+            <Action>75 0 1 5</Action>
+        </Event>
+    </Russian>
+</Instructions>

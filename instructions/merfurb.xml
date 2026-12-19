@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Instructions>
+    <Video id="merfurb"/>
+    <English>
+        <Event time="1.26">
+            <Action>75 0 3 2</Action>
+        </Event>
+        <Event time="12.11">
+            <Action>75 0 3 3</Action>
+        </Event>
+        <Event time="15.65">
+            <Action>75 0 3 4</Action>
+        </Event>
+        <Event time="27.64">
+            <Action>75 0 3 5</Action>
+        </Event>
+        <Event time="99.9">
+            <Action>75 0 3 6</Action>
+        </Event>
+    </English>
+    <Russian>
+        <Event time="1.76">
+            <Action>73 0 3 2</Action>
+        </Event>
+        <Event time="11.64">
+            <Action>73 0 3 3</Action>
+        </Event>
+        <Event time="15.28">
+            <Action>73 0 3 4</Action>
+        </Event>
+        <Event time="27.17">
+            <Action>73 0 3 5</Action>
+        </Event>
+        <Event time="99.9">
+            <Action>73 0 3 6</Action>
+        </Event>
+    </Russian>
+</Instructions>
