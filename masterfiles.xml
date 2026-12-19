@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<masterfiles>
+    <videos>
+        <file name="cantstopthefeeling.ogv" size="13731307"/>
+        <file name="shakeitoff.ogv" size="13731307"/>
+        <file name="topfurbyfails.ogv" size="13731307"/>
+        <file name="merfurb.ogv" size="46789470"/>
+    </videos>
+    <pngs>
+        <file name="cantstopthefeeling.png" size="122362"/>
+        <file name="shakeitoff.png" size="122362"/>
+        <file name="topfurbyfails.png" size="122362"/>
+        <file name="merfurb.png" size="122362"/>
+    </pngs>
+    <instructions>
+        <file name="cantstopthefeeling.xml" size="659"/>
+        <file name="shakeitoff.xml" size="651"/>
+        <file name="merfurb.xml" size="990"/>
+        <file name="topfurbyfails.xml" size="820"/>
+    </instructions>
+    <dlcs>
+        <file name="tu200010.dlc" size="411984"/>
+        <file name="tr200010.dlc" size="733936"/>
+    </dlcs>
+</masterfiles>
